@@ -8,7 +8,7 @@ I received my B.S. in Computer Science from National Tsing Hua University (NTHU)
 
 My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis.
 
-**I am currently applying to Ph.D. programs for Fall 2027.**
+<strong style="color: #f87171;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
 
 {% comment %}
 ## News
@@ -27,7 +27,7 @@ and remove the manual Publications section below to avoid duplication.
 
 **Online Bin Packing with Dispatch Deadlines**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
-**Best Paper.** ISAAC 2026 (37th International Symposium on Algorithms and Computation).<br>
+**Best Paper.** 37th International Symposium on Algorithms and Computation (ISAAC), 2026.<br>
 [[arXiv]](https://arxiv.org/abs/2611.08792) [[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24)
 
 ## Preprints
@@ -43,7 +43,7 @@ Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
 
 ## Service
 
-- Subreviewer: WALCOM 2027 (21st International Conference and Workshops on Algorithms and Computation).
+- Subreviewer: 21st International Conference and Workshops on Algorithms and Computation (WALCOM), 2027.
 
 {% comment %}
 Academic services section provided by the Minimal Light template.
