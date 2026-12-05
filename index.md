@@ -1,12 +1,15 @@
+
 ---
 layout: homepage
 ---
 
 ## About Me
 
-I received my B.S. in Computer Science from National Tsing Hua University (NTHU), Taiwan, in June 2026, where I conducted research under the supervision of Prof. Wing-Kai Hon.
+I received my B.S. in Computer Science from National Tsing Hua University (NTHU) in June 2026, where I was fortunate to have worked closely with Professors [Wing-Kai Hon](https://www.cs.nthu.edu.tw/~wkhon/) and [Kazuo Iwama](https://ieem.site.nthu.edu.tw/p/406-1310-217383,r5910.php?Lang=en).
 
 My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis.
+
+**I am currently applying to Ph.D. programs for Fall 2027.**
 
 {% comment %}
 ## News
@@ -14,35 +17,47 @@ My research interests lie in theoretical computer science, particularly online a
 - **[Month Year]** Add a news item here.
 {% endcomment %}
 
+{% comment %}
+Original Minimal Light publication renderer. Uncomment to restore it,
+and remove the manual Publications section below to avoid duplication.
+
 {% include_relative _includes/publications.md %}
+{% endcomment %}
+
+## Publications
+
+**Online Bin Packing with Dispatch Deadlines**<br>
+Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
+**Best Paper.** ISAAC 2026 (37th International Symposium on Algorithms and Computation).<br>
+[[arXiv]](https://arxiv.org/abs/2611.08792) [[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24)
 
 ## Preprints
 
-**[Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases](https://arxiv.org/abs/2611.09611)**
+Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases<br>
+Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
+[[arXiv]](https://arxiv.org/abs/2611.09611)
 
-Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, **Li-Tzu Yang**
-
-*arXiv preprint, 2026.* [PDF](https://arxiv.org/pdf/2611.09611)
-
-{% comment %}
 ## Teaching
 
 - Teaching Assistant, Algorithms, NTHU, Spring 2026.
 - Teaching Assistant, Hardware Design and Lab., NTHU, Fall 2024.
-{% endcomment %}
 
-{% comment %}
-## Honors and Awards
+## Service
 
-- Add honors and awards here.
-{% endcomment %}
+- Subreviewer: WALCOM 2027 (21st International Conference and Workshops on Algorithms and Computation).
 
 {% comment %}
 Academic services section provided by the Minimal Light template.
 Remove the surrounding Liquid comment tags to enable it.
+Replace the sample entries and remove the manual Service section first.
 
 {% include_relative _includes/service.md %}
 {% endcomment %}
+
+## Honors and Awards
+
+- ISAAC 2026 Best Paper Award.
+- Academic Achievement Award, NTHU (Fall 2021, Spring 2022, Fall 2023, Spring 2025, Fall 2025, Spring 2026).
 
 {% comment %}
 ## Miscellaneous
