@@ -22,7 +22,7 @@ github_link: https://github.com/bretonyang
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
 # avatar: ./assets/img/avatar.png
-avatar: ./assets/img/profile.png
+avatar: ./assets/img/profile.jpg
 # favicon: ./assets/img/favicon.png
 favicon: ./assets/img/favicon-32x32.png
 # favicon_dark: ./assets/img/favicon-dark.png
