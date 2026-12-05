@@ -41,7 +41,7 @@ Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, **Li-Tzu Yang**
 Academic services section provided by the Minimal Light template.
 Remove the surrounding Liquid comment tags to enable it.
 
-{% include_relative _includes/services.md %}
+{% include_relative _includes/service.md %}
 {% endcomment %}
 
 {% comment %}
