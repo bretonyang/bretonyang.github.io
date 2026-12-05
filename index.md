@@ -1,23 +1,52 @@
+
 ---
 layout: homepage
 ---
 
 ## About Me
 
-I am a Ph.D. student at ...
+I received my B.S. in Computer Science from National Tsing Hua University (NTHU), Taiwan, in June 2026, where I conducted research under the supervision of Prof. Wing-Kai Hon.
 
-## Research Interests
+My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis.
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
-
+{% comment %}
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[Month Year]** Add a news item here.
+{% endcomment %}
 
 {% include_relative _includes/publications.md %}
 
-{% include_relative _includes/service.md %}
+## Preprints
+
+**[Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases](https://arxiv.org/abs/2611.09611)**
+
+Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, **Li-Tzu Yang**
+
+*arXiv preprint, 2026.* [PDF](https://arxiv.org/pdf/2611.09611)
+
+{% comment %}
+## Teaching
+
+- Teaching Assistant, Algorithms, NTHU, Spring 2026.
+- Teaching Assistant, Hardware Design and Lab., NTHU, Fall 2024.
+{% endcomment %}
+
+{% comment %}
+## Honors and Awards
+
+- Add honors and awards here.
+{% endcomment %}
+
+{% comment %}
+Academic services section provided by the Minimal Light template.
+Remove the surrounding Liquid comment tags to enable it.
+
+{% include_relative _includes/services.md %}
+{% endcomment %}
+
+{% comment %}
+## Miscellaneous
+
+- Add personal interests or other information here.
+{% endcomment %}
