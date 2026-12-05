@@ -32,7 +32,7 @@ Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
 
 ## Preprints
 
-Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases<br>
+**Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
 [[arXiv]](https://arxiv.org/abs/2611.09611)
 
