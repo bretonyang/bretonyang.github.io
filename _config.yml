@@ -7,8 +7,8 @@ email: breton0429 (at) gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Li-Tzu Yang, 楊立慈, Breton Yang, theoretical computer science, online algorithms, bin packing
-description: Personal academic website of Li-Tzu Yang. Research interests include theoretical computer science, online algorithms, and competitive analysis.
+keywords: Li-Tzu Yang, 楊立慈, Breton Yang, theoretical computer science, online algorithms, competitive analysis, bin packing
+description: Personal academic website of Li-Tzu Yang. Research interests include theoretical computer science, online algorithms, competitive analysis, and bin packing.
 canonical: https://bretonyang.github.io/
 
 # Links
@@ -21,7 +21,8 @@ github_link: https://github.com/bretonyang
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
-avatar: ./assets/img/avatar.png
+# avatar: ./assets/img/avatar.png
+avatar: ./assets/img/profile.png
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 
