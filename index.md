@@ -8,7 +8,7 @@ I received my B.S. in Computer Science from National Tsing Hua University (NTHU)
 
 My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis. My work involves deriving possibility results (e.g., designing and analyzing algorithms) and impossibility results (e.g., constructing adversaries) for optimization problems under uncertainty. I'm especially drawn to theoretical results with real-world applications (e.g., simple heuristics that work well or explanations for the discrepancy between theory and practice).
 
-<strong style="color: #f87171;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
+<strong style="color: #A33B3B;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
 
 {% comment %}
 ## News
@@ -28,7 +28,7 @@ and remove the manual Publications section below to avoid duplication.
 **Online Bin Packing with Dispatch Deadlines**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
 37th International Symposium on Algorithms and Computation (ISAAC 2026)<br>
-<strong style="color: #f87171;">Best Paper Award</strong><br>
+<strong style="color: #A33B3B;">Best Paper Award</strong><br>
 [[arXiv]](https://arxiv.org/abs/2611.08792) [[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24)
 
 ## Preprints
