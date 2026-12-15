@@ -6,7 +6,7 @@ layout: homepage
 
 I received my B.S. in Computer Science from National Tsing Hua University (NTHU) in June 2026, where I was fortunate to have worked closely with Professors [Wing-Kai Hon](https://www.cs.nthu.edu.tw/~wkhon/) and [Kazuo Iwama](https://ieem.site.nthu.edu.tw/p/406-1310-217383,r5910.php?Lang=en).
 
-My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis. I am interested in deriving possibility results (e.g., designing and analyzing algorithms) and impossibility results (e.g., constructing adversaries) for optimization problems under uncertainty. I'm especially drawn to theoretical results with real-world applications (e.g., simple heuristics that work well or explanations for the discrepancy between theory and practice).
+My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis. My work involves deriving possibility results (e.g., designing and analyzing algorithms) and impossibility results (e.g., constructing adversaries) for optimization problems under uncertainty. I'm especially drawn to theoretical results with real-world applications (e.g., simple heuristics that work well or explanations for the discrepancy between theory and practice).
 
 <strong style="color: #f87171;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
 
