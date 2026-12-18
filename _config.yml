@@ -13,9 +13,10 @@ canonical: https://bretonyang.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?user=ITNVxM4AAAAJ
-orcid: https://orcid.org/0009-0007-3733-9605
 cv_link: assets/files/CV.pdf
+google_scholar: https://scholar.google.com/citations?user=ITNVxM4AAAAJ
+dblp: https://dblp.org/pid/451/6682.html
+orcid: https://orcid.org/0009-0007-3733-9605
 github_link: https://github.com/bretonyang
 # linkedin: https://www.linkedin.com/
 # twitter: https://twitter.com/
