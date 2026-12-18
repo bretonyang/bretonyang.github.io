@@ -66,26 +66,32 @@
         <br>
         <br>
         <div class="social-icons">
+        {% if site.cv_link %}
+        <a href="{{ site.cv_link }}" title="Curriculum Vitae" aria-label="Curriculum Vitae">
+          <i class="ai ai-cv"></i>
+        </a>
+        {% endif %}
+          
         {% if site.google_scholar %}
-        <a href="{{ site.google_scholar }}">
+        <a href="{{ site.google_scholar }}" title="Google Scholar" aria-label="Google Scholar">
           <i class="ai ai-google-scholar"></i>
         </a>  
         {% endif %}
 
+        {% if site.dblp %}
+        <a href="{{ site.dblp }}" title="DBLP" aria-label="DBLP">
+          <i class="ai ai-dblp"></i>
+        </a>
+        {% endif %}
+
         {% if site.orcid %}
-        <a href="{{ site.orcid }}">
+        <a href="{{ site.orcid }}" title="ORCID" aria-label="ORCID">
           <i class="ai ai-orcid"></i>
         </a>
         {% endif %}
 
-        {% if site.cv_link %}
-        <a href="{{ site.cv_link }}">
-          <i class="ai ai-cv"></i>
-        </a>
-        {% endif %}
-
         {% if site.github_link %}
-        <a href="{{ site.github_link }}">
+        <a href="{{ site.github_link }}" title="GitHub" aria-label="GitHub">
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
