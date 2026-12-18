@@ -46,7 +46,14 @@
         <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
         {% endif %}
 
-        <h1>{{ site.title }}</h1>
+        <h1>{{ site.title }}
+          {% if site.chinese_name %}
+          <br>
+          <span lang="zh-Hant" style="font-size: 0.8em;">
+            {{ site.chinese_name }}
+          </span>
+          {% endif %}
+        </h1>
 
         {% if site.position %}
         <position>{{ site.position }}</position>
