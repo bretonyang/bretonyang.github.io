@@ -8,7 +8,9 @@ I received my B.S. in Computer Science from National Tsing Hua University (NTHU)
 
 My research interests lie in theoretical computer science, particularly online algorithms, competitive analysis, and beyond worst-case analysis. My work involves deriving possibility results (e.g., designing and analyzing algorithms) and impossibility results (e.g., constructing adversaries) for optimization problems under uncertainty. I'm especially drawn to theoretical results with real-world applications (e.g., simple heuristics that work well or explanations for the discrepancy between theory and practice).
 
-<strong style="color: #dc2626;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
+<strong style="color: #ef4444;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
+
+<strong style="color: #ef4444;">Military service notice:</strong> I will be fulfilling my compulsory military service in Taiwan from December 28, 2026, to late April 2027. During this period, I will have limited internet access and may not be able to respond to emails promptly.
 
 {% comment %}
 ## News
@@ -28,7 +30,7 @@ and remove the manual Publications section below to avoid duplication.
 **Online Bin Packing with Dispatch Deadlines**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
 37th International Symposium on Algorithms and Computation (ISAAC 2026)<br>
-<strong style="color: #dc2626;">Best Paper Award</strong><br>
+<strong style="color: #ef4444;">Best Paper Award</strong><br>
 [[arXiv]](https://arxiv.org/abs/2611.08792) [[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24)
 
 ## Preprints
