@@ -10,7 +10,7 @@ My research interests lie in theoretical computer science, particularly online a
 
 <strong style="color: #ef4444;">I am currently applying to Ph.D. programs for Fall 2027.</strong><br>
 
-<strong style="color: #ef4444;">Military service notice:</strong> I will be fulfilling my compulsory military service in Taiwan from December 28, 2026, to late April 2027. During this period, I will have limited internet access and may not be able to respond to emails promptly.
+<strong style="color: #ef4444;">Military service notice:</strong> I will be fulfilling my compulsory military service in Taiwan from December 28, 2026, to late April 2027. During this period, I will have severely limited internet access and will not be able to respond promptly.
 
 {% comment %}
 ## News
