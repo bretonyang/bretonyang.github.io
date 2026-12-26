@@ -39,8 +39,8 @@ Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
 
 ## Teaching
 
-- TA for Algorithms, NTHU, Spring 2026
-- TA for Hardware Design and Lab., NTHU, Fall 2024
+- Teaching Assistant, Algorithms, NTHU, Spring 2026
+- Teaching Assistant, Hardware Design and Lab., NTHU, Fall 2024
 
 ## Service
 
