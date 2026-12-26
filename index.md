@@ -29,24 +29,22 @@ and remove the manual Publications section below to avoid duplication.
 
 **Online Bin Packing with Dispatch Deadlines**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
-37th International Symposium on Algorithms and Computation (ISAAC 2026)<br>
-<strong style="color: #ef4444;">Best Paper Award</strong><br>
+ISAAC 2026, <strong style="color: #ef4444;">Best Paper Award</strong><br>
 [[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24) [[arXiv]](https://doi.org/10.48550/arXiv.2611.08792)
-
-## Preprints
 
 **Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
+Preprint, August 2026<br>
 [[arXiv]](https://doi.org/10.48550/arXiv.2611.09611)
 
 ## Teaching
 
-- Teaching Assistant, Algorithms, NTHU, Spring 2026.
-- Teaching Assistant, Hardware Design and Lab., NTHU, Fall 2024.
+- TA for Algorithms, NTHU, Spring 2026
+- TA for Hardware Design and Lab., NTHU, Fall 2024
 
 ## Service
 
-- Subreviewer: 21st International Conference and Workshops on Algorithms and Computation (WALCOM 2027).
+- Subreviewer: WALCOM 2027
 
 {% comment %}
 Academic services section provided by the Minimal Light template.
@@ -58,8 +56,8 @@ Replace the sample entries and remove the manual Service section first.
 
 ## Honors and Awards
 
-- ISAAC 2026 Best Paper Award.
-- Outstanding Academic Achievement Award, NTHU (Fall 2021, Spring 2022, Fall 2023, Spring 2025, Fall 2025, Spring 2026).
+- ISAAC 2026 Best Paper Award
+- Outstanding Academic Achievement Award, NTHU (Fall 2021, Spring 2022, Fall 2023, Spring 2025, Fall 2025, Spring 2026)
 
 {% comment %}
 ## Miscellaneous
