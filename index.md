@@ -30,7 +30,7 @@ and remove the manual Publications section below to avoid duplication.
 **Online Bin Packing with Dispatch Deadlines**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Kazuo Iwama, Li-Tzu Yang<br>
 *ISAAC 2026, <strong style="color: #ef4444;">Best Paper Award</strong>*<br>
-[[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24) [[arXiv]](https://doi.org/10.48550/arXiv.2611.08792)
+[[doi]](https://doi.org/10.4230/LIPIcs.ISAAC.2026.24) [[arXiv]](https://doi.org/10.48550/arXiv.2611.08792) [[slides]](/assets/files/ISAAC-2026-slides.pdf)
 
 **Online Timely Bin Packing Revisited: A Simpler Algorithm with Optimality in Special Cases**<br>
 Pei-Lin Chiang, Wing-Kai Hon, Ying-Chia Huang, Li-Tzu Yang<br>
