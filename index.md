@@ -59,6 +59,10 @@ Replace the sample entries and remove the manual Service section first.
 - ISAAC 2026 Best Paper Award
 - Outstanding Academic Achievement Award, NTHU (Fall 2021, Spring 2022, Fall 2023, Spring 2025, Fall 2025, Spring 2026)
 
+## Misc.
+
+- [Slides](/assets/files/online-metric-tsp-slides.pdf) for a course presentation on *Online Metric TSP* (ESA 2025), Online Algorithms, NTHU, Spring 2026
+
 {% comment %}
 ## Miscellaneous
 
